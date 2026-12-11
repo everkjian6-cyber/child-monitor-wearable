@@ -1,3 +1,4 @@
+The Android app is here: https://github.com/siiena25/health-and-activity-monitor-ml
 # Child Monitor Wearable: firmware, data collection and activity model
 
 Part of the USI *Edge Computing in IoT* group project: a wrist wearable for child monitoring.
